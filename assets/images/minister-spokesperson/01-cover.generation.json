@@ -1,0 +1,12 @@
+{
+ "provider": "Google Vertex AI / Nano Banana Pro",
+ "model": "gemini-3-pro-image",
+ "prompt": "Edit this image: keep the whole illustration exactly as it is and add only text in the empty left area, left aligned, vertically centred, in an elegant cream serif, over exactly four lines: 'Many agents' / 'decide.' / 'One agent' / 'communicates.' with a small gap between the second and third line. Below it, smaller, cream sans-serif on one line: 'The Minister–Spokesperson Pattern'. No text overlaps the furniture.",
+ "base_prompt": "Cover art. Left third: the large serif title 'Many agents decide. One communicates.' on three lines, and under it, smaller, sans-serif 'The Minister–Spokesperson Pattern'. Right two thirds: a semicircle of five tall teal glass ministerial chairs or desks seen from slightly above, each with its own softly glowing emblem (a coin, a document, a wave line, a calendar, a shield). From each a fine teal line flows to a single amber lectern with one microphone in the middle foreground. From the lectern one calm amber beam goes forward to a single small empty chair, the person's place. Cinematic, quiet, dignified. Art direction: premium editorial technology illustration, wide 16:9, deep midnight navy background (#0a1428). Cards of dark translucent glass with thin luminous edges. Teal (#4fd1c5) means information and ministers; warm amber (#f0a94a) means the spokesperson and communication. Headings in an elegant cream serif, labels in a clean cream sans-serif, all text large enough to read on a phone. Generous empty space, precise geometry, restrained glow. Render ONLY the text quoted in this prompt, spelled exactly, each once unless stated. No other words, letters or numbers, no logos, no robots, no brains, no real people, no faces, no flags, no circuit patterns.",
+ "size": [
+  2752,
+  1536
+ ],
+ "generated_at": "2026-12-01T14:03:45.203649+00:00",
+ "purpose": "Conceptual article illustration; not runtime evidence"
+}
