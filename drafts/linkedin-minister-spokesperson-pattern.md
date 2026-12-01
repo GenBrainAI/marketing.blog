@@ -115,6 +115,24 @@ Here is how the rules could play out together.
 
 No fixed sequence produces this. The ministers contribute what is true and what they need. The spokesperson decides what comes first, when to stay silent, and what to say, show or send.
 
+## The simplest form, on a real call
+
+That conversation is an illustration. This one happened: one minister, one spokesperson, in a boutique assistant on agent.ceo. The shop's data is fictional and the owner's voice is synthetic. The call is real, and it plays uncut and in real time up to the second answer. (50 seconds, with sound.)
+
+<!-- LinkedIn: upload the video here: assets/images/minister-spokesperson/07-real-call.mp4 -->
+
+![A real call beside its timeline. The shop owner asks for a dress and its price. The spokesperson says let me check, the minister checks the records, and the spokesperson answers: two in medium, 149 euros each.](../assets/images/minister-spokesperson/07-real-call.jpg)
+
+Watch the three rows.
+
+- **The owner asks** whether a dress is in stock in medium, and what it costs.
+- **The spokesperson answers first.** It doesn't know, so it says "Let me check" about four seconds after the owner stops speaking.
+- **The minister works.** It checks the shop's records for about ten seconds. It has no voice in the call.
+- **The spokesperson tells:** "Yes, we have two in medium, a hundred and forty-nine euros each."
+- **The owner asks about a small.** The spokesperson says "Two in small as well" without waiting for another check. Then the minister gets a report of what was said: told, not just true.
+
+The wait isn't gone. The first answer still came about 17 seconds after the question. The follow-up took four, because nothing new had to be asked. A minister that reports what is likely to be needed next saves the person a wait.
+
 ## Where this comes from
 
 I came to the pattern by building voice assistants at agent.ceo, starting with its simplest form: one minister, one spokesperson, speech and pictures. That form is what we have built and measured. Several ministers and more channels are the general form described here, and where we are heading.

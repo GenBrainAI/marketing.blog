@@ -2,7 +2,7 @@
 platform: linkedin
 post_type: article-share
 status: draft
-image: ../../assets/images/minister-spokesperson/01-cover.jpg
+video: ../../assets/images/minister-spokesperson/07-real-call.mp4
 ---
 
 Your AI agents shouldn't all talk to you.
@@ -33,7 +33,9 @@ An agent can know something important while you were interrupted, hung up, or ne
 
 Information is owed, not queued.
 
-I've written up the seven rules, a worked example, what we have built so far and what it costs. Link in the first comment.
+The video is a real call in real time, in the simplest form: one minister, one spokesperson. (Fictional shop data, synthetic owner's voice.)
+
+I've written up the seven rules, a worked example and what it costs. Link in the first comment.
 
 Who speaks for your agents?
 
