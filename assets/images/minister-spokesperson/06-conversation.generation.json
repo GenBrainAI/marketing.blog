@@ -1,0 +1,11 @@
+{
+ "provider": "Google Vertex AI / Nano Banana Pro",
+ "model": "gemini-3-pro-image",
+ "prompt": "An illustrated storyboard with heading 'One conversation, three ministers'. Five glass panels in one row, read left to right, joined by a thin amber timeline. The owner's speech bubbles are cream white. Panel 1: a cream speech bubble with 'Can we file the VAT return?'. Panel 2: three teal emblems (percent sign, document, wave line) sending lines to an amber microphone, caption 'Ministers report'. Panel 3: an amber speech bubble 'One receipt is missing.' above a table of blank rows with one row glowing. Panel 4: a cream speech bubble with 'I'll find it tonight.'. Panel 5: an amber envelope, caption 'Upload link sent'. Text large: bubbles nearly fill their panels. Art direction: premium editorial technology illustration, wide 16:9, deep midnight navy background (#0a1428). Cards of dark translucent glass with thin luminous edges. Teal (#4fd1c5) means information and ministers; warm amber (#f0a94a) means the spokesperson and communication. Headings in an elegant cream serif, labels in a clean cream sans-serif, all text large enough to read on a phone. Generous empty space, precise geometry, restrained glow. Render ONLY the text quoted in this prompt, spelled exactly, each once unless stated. No other words, letters or numbers, no logos, no robots, no brains, no real people, no faces, no flags, no circuit patterns.",
+ "size": [
+  2752,
+  1536
+ ],
+ "generated_at": "2026-12-01T14:02:28.850706+00:00",
+ "purpose": "Conceptual article illustration; not runtime evidence"
+}

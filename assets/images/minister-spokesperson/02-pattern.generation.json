@@ -1,0 +1,11 @@
+{
+ "provider": "Google Vertex AI / Nano Banana Pro",
+ "model": "gemini-3-pro-image",
+ "prompt": "A clear architecture illustration, read left to right, with heading at top 'Ministers decide. The spokesperson communicates.' Left column: three stacked teal glass cards labelled 'VAT', 'Invoices', 'Cash flow'. Centre: one large amber glass card labelled 'Spokesperson' with the smaller line 'words, timing, channel'. Right column: three stacked glass cards with icons, labelled 'Say' (sound wave), 'Show' (bar chart), 'Send' (envelope). Far right: one round node labelled 'Person'. Three teal arrows run from the left cards INTO the spokesperson, with one shared label above them 'facts, questions, warnings'. One amber line runs back from the bottom of the spokesperson and ends in an arrowhead on a thin amber bracket that encloses ALL THREE left cards together, labelled 'what was delivered'. A cream line runs from the bottom of Person, under the right column, back to the bottom of the spokesperson with an arrowhead there, labelled 'answers, requests'. Three amber arrows run from the spokesperson to Say, Show and Send, and each of those has an arrow to Person. No arrow connects a left card to Person. Art direction: premium editorial technology illustration, wide 16:9, deep midnight navy background (#0a1428). Cards of dark translucent glass with thin luminous edges. Teal (#4fd1c5) means information and ministers; warm amber (#f0a94a) means the spokesperson and communication. Headings in an elegant cream serif, labels in a clean cream sans-serif, all text large enough to read on a phone. Generous empty space, precise geometry, restrained glow. Render ONLY the text quoted in this prompt, spelled exactly, each once unless stated. No other words, letters or numbers, no logos, no robots, no brains, no real people, no faces, no flags, no circuit patterns.",
+ "size": [
+  2752,
+  1536
+ ],
+ "generated_at": "2026-12-01T14:02:02.066483+00:00",
+ "purpose": "Conceptual article illustration; not runtime evidence"
+}

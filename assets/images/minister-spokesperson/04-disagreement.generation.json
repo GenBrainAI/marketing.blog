@@ -1,0 +1,13 @@
+{
+ "provider": "Google Vertex AI / Nano Banana Pro",
+ "model": "gemini-3-pro-image",
+ "prompt": "Edit this image: keep everything exactly as it is except the two teal lines BELOW the lectern. Remove their horizontal turns: they leave the lectern base side by side and run straight down as two short vertical parallel lines, each with an arrowhead, both ending on the top edge of the amber panel at its centre.",
+ "base_prompt": "Heading 'Surface the disagreement. Never smooth it over.' Two teal glass cards facing each other, left card titled 'VAT' with the line 'Ready to file', right card titled 'Cash flow' with the line 'Not this week'. Between and below them an amber lectern with a microphone. Both teal lines reach the lectern and stay two separate, parallel, unmixed strands as they leave its base, as a pair of parallel strands that both end in arrowheads on the top edge of ONE wide amber glass panel at the bottom, the pair centred. Inside that one panel, three evenly spaced labels separated by two thin vertical dividers: 'Reconcile', 'Escalate', 'Let the person choose'. No other lines. Card interiors are completely plain. Art direction: premium editorial technology illustration, wide 16:9, deep midnight navy background (#0a1428). Cards of dark translucent glass with thin luminous edges. Teal (#4fd1c5) means information and ministers; warm amber (#f0a94a) means the spokesperson and communication. Headings in an elegant cream serif, labels in a clean cream sans-serif, all text large enough to read on a phone. Generous empty space, precise geometry, restrained glow. Render ONLY the text quoted in this prompt, spelled exactly, each once unless stated. No other words, letters or numbers, no logos, no robots, no brains, no real people, no faces, no flags, no circuit patterns.",
+ "size": [
+  2752,
+  1536
+ ],
+ "generated_at": "2026-12-01T14:03:44.628748+00:00",
+ "purpose": "Conceptual article illustration; not runtime evidence",
+ "post_processing": "overlay_disagreement.py draws the strands below the lectern and the bracket"
+}

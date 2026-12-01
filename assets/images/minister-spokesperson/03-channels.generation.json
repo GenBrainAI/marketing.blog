@@ -1,0 +1,11 @@
+{
+ "provider": "Google Vertex AI / Nano Banana Pro",
+ "model": "gemini-3-pro-image",
+ "prompt": "Heading 'The channel is part of the message'. Three equal tall glass panels side by side. Panel one titled 'Say' with an amber sound wave and the line 'A warning. A decision.' Panel two titled 'Show' with a glowing simple chart and a table with one highlighted row of blank cells, and the line 'Figures. Comparisons.' Panel three titled 'Send' with an envelope and a document, and the line 'What must last.' One continuous amber ribbon of light passes through all three panels from left to right. Below the panels a single centred line: 'One message, three channels'. Art direction: premium editorial technology illustration, wide 16:9, deep midnight navy background (#0a1428). Cards of dark translucent glass with thin luminous edges. Teal (#4fd1c5) means information and ministers; warm amber (#f0a94a) means the spokesperson and communication. Headings in an elegant cream serif, labels in a clean cream sans-serif, all text large enough to read on a phone. Generous empty space, precise geometry, restrained glow. Render ONLY the text quoted in this prompt, spelled exactly, each once unless stated. No other words, letters or numbers, no logos, no robots, no brains, no real people, no faces, no flags, no circuit patterns.",
+ "size": [
+  2752,
+  1536
+ ],
+ "generated_at": "2026-12-01T14:00:30.128084+00:00",
+ "purpose": "Conceptual article illustration; not runtime evidence"
+}

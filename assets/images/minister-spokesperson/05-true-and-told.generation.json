@@ -1,0 +1,11 @@
+{
+ "provider": "Google Vertex AI / Nano Banana Pro",
+ "model": "gemini-3-pro-image",
+ "prompt": "Heading 'True is not told'. A horizontal path of four glass cards joined by arrows left to right: 'Known' (teal), 'Owed' (teal turning amber), 'Delivered' (amber), 'Told' (bright amber with a check mark). A curved dashed arrow returns from 'Delivered' back above to 'Owed', labelled 'not enough evidence'. Under 'Owed' a thin arrow goes down to a grey card with bright readable cream text 'Withdrawn'. Under 'Known' a thin arrow goes down to a teal card 'Kept', and a thin arrow labelled 'on request' goes from 'Kept' diagonally up to 'Owed'. Centred at the bottom, the line 'Information is owed, not queued'. Art direction: premium editorial technology illustration, wide 16:9, deep midnight navy background (#0a1428). Cards of dark translucent glass with thin luminous edges. Teal (#4fd1c5) means information and ministers; warm amber (#f0a94a) means the spokesperson and communication. Headings in an elegant cream serif, labels in a clean cream sans-serif, all text large enough to read on a phone. Generous empty space, precise geometry, restrained glow. Render ONLY the text quoted in this prompt, spelled exactly, each once unless stated. No other words, letters or numbers, no logos, no robots, no brains, no real people, no faces, no flags, no circuit patterns.",
+ "size": [
+  2752,
+  1536
+ ],
+ "generated_at": "2026-12-01T14:02:25.864326+00:00",
+ "purpose": "Conceptual article illustration; not runtime evidence"
+}
