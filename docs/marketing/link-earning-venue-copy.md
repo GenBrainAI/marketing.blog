@@ -1,10 +1,10 @@
 # Link-earning venue copy — ready to paste (the founder submits)
 
-Row `task-8d17c81d` · plan: [`link-earning-plan.md`](link-earning-plan.md) lane 2. **No agent submits, posts or opens a PR here.**
+Row `task-8d17c81d` · **No agent submits, posts or opens a PR here.**
 Shared facts and the "never write" list come from [`off-page-submissions.md`](off-page-submissions.md) §1. Use the
 same strings everywhere, so every listing resolves to one entity.
 
-Truth codes are the content calendar's: **R** roles, **K** scoped keys, **A** approvals, **L** loops, **P** pricing.
+Claim codes: **R** roles, **K** scoped keys, **A** approvals, **L** loops, **P** pricing.
 Anything not coded is context, not a product claim.
 
 ## 1. e2b-dev/awesome-ai-agents — "Closed-source projects and companies"
@@ -30,7 +30,7 @@ General purpose, Productivity, Multi-agent
 - Organization API keys carry specific scopes, are listed without their secret values, and are refused after revocation
 - Loops run on a schedule with a turn cap and a wall-clock limit, keep their output, and stop on a signal
 - An agent's proposal waits for a person to approve or reject it, and the decision is kept
-- Bring your own model key; flat per-agent pricing from $50/month
+- Bring your own model key; flat per-seat pricing from $50/month
 
 ### Links
 - [Web](https://agent.ceo/)
