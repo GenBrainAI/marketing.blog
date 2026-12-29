@@ -1,7 +1,7 @@
 # Off-page submissions — G2, Capterra, Product Hunt, AI-agent directories
 
-Row `task-388aca82` · verifier ceo · **Nothing here is submitted by an agent.** Restart plan channel 3
-("off-page entity presence"). Baseline today: **0 directory or review profiles** (restart plan §3 search).
+Row `task-388aca82` · verifier ceo · **Nothing here is submitted by an agent.** Part of step 5
+of the current marketing plan. Baseline today: **0 directory or review profiles**.
 Every submission waits for the founder's go, and most need his work email and a login anyway.
 
 ## 0. Before ANY submission: five gates
