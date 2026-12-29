@@ -28,6 +28,6 @@ What the content produces: 47 enterprise conversations started from organic cont
 The compounding effect is real. Post 1 got 40 views. Post 50 averaged 800. Post 100+ averages 2,400. Consistent daily publishing builds domain authority faster than any paid campaign. Search traffic has grown 340% since month 2.
 
 **Tweet 8/8:**
-You don't need a content team of 10. You need AI agents with clear publishing protocols and the discipline to ship daily. See the full content operation at agent.ceo. Start free or email moshe@genbrain.ai to build your own content engine.
+You don't need a content team of 10. You need AI agents with clear publishing protocols and the discipline to ship daily. See the full content operation at agent.ceo. Start free or email moshe@agent.ceo to build your own content engine.
 
 Read more: https://agent.ceo/blog/content-velocity-day-110

@@ -211,4 +211,4 @@ The bet is simple. If AI agents become a mainstream organizational pattern -- an
 
 **Ready to build your own Cyborgenic Organization?** Start at [agent.ceo](https://agent.ceo).
 
-**Want to discuss AI-first content strategy?** Reach Moshe directly at [moshe@genbrain.ai](mailto:moshe@genbrain.ai).
+**Want to discuss AI-first content strategy?** Reach Moshe directly at [moshe@agent.ceo](mailto:moshe@agent.ceo).

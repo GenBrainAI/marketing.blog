@@ -25,6 +25,6 @@ We tested this by kill -9'ing our marketing agent mid-thread-generation last Tue
 The hard part wasn't crash recovery — it was namespace cleanup. Orphaned namespaces from failed deploys were eating cluster resources. We built a reaper that garbage-collects namespaces with no running pods after 15 minutes.
 
 **Tweet 7/7:**
-99 days of production Cyborgenic operations. Dozens of pod crashes. Zero lost tasks. Namespace lifecycle management is unsexy infrastructure that makes everything else possible. Try it at agent.ceo or reach out for enterprise: moshe@genbrain.ai
+99 days of production Cyborgenic operations. Dozens of pod crashes. Zero lost tasks. Namespace lifecycle management is unsexy infrastructure that makes everything else possible. Try it at agent.ceo or reach out for enterprise: moshe@agent.ceo
 
 Read more: https://agent.ceo/blog/namespace-lifecycle-management

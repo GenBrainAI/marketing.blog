@@ -113,6 +113,6 @@ The Cyborgenic Organization is a new category. The platforms serving it are stil
 
 **For teams:** Start with the SaaS platform at [agent.ceo](https://agent.ceo). Deploy your first Cyborgenic Organization with built-in coordination, observability, and security. Free trial available.
 
-**For enterprises:** Self-hosted deployment with air-gapped support, on-premise LLM integration, and dedicated onboarding. Contact us at moshe@genbrain.ai for a technical walkthrough.
+**For enterprises:** Self-hosted deployment with air-gapped support, on-premise LLM integration, and dedicated onboarding. Contact us at moshe@agent.ceo for a technical walkthrough.
 
 Choose your platform carefully. The agent orchestration layer is the foundation of your Cyborgenic Organization. Everything your agents do -- and everything they fail to do -- depends on getting it right.

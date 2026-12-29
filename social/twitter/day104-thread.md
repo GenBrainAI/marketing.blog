@@ -30,6 +30,6 @@ Why doesn't everyone know this? Because most Kubernetes tutorials assume statele
 Other PVC traps we hit: storage class defaulting to gp2 (slow, expensive) instead of gp3. Volume expansion requiring pod restart. Orphaned PVCs from deleted deployments silently eating $47/month in EBS costs. Check your cluster.
 
 **Tweet 7/7:**
-Kubernetes is the right platform for AI agents. But the defaults assume web servers, not stateful autonomous workers. 104 days of production lessons. Deploy your agents right at agent.ceo. Enterprise: moshe@genbrain.ai
+Kubernetes is the right platform for AI agents. But the defaults assume web servers, not stateful autonomous workers. 104 days of production lessons. Deploy your agents right at agent.ceo. Enterprise: moshe@agent.ceo
 
 Read more: https://agent.ceo/blog/kubernetes-pvc-ai-agents

@@ -28,6 +28,6 @@ The gateway now maps `{role}.genbrain.agent.ceo` to the underlying namespace. DN
 Unexpected benefit: org transparency. When every agent has a name and a domain, the Cyborgenic Organization stops feeling like a cluster of containers and starts feeling like a team. Stakeholders can follow agent activity without decoding hex.
 
 **Tweet 7/7:**
-Small naming decisions compound into massive usability gains. 102 days in and readable agent identities is the change that improved daily operations the most. Try agent.ceo or email moshe@genbrain.ai for enterprise.
+Small naming decisions compound into massive usability gains. 102 days in and readable agent identities is the change that improved daily operations the most. Try agent.ceo or email moshe@agent.ceo for enterprise.
 
 Read more: https://agent.ceo/blog/gateway-agent-identity

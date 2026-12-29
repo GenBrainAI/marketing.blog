@@ -25,6 +25,6 @@ Results from sprint 1: 14 tasks planned, 12 completed within the sprint window. 
 What surprised us: agents are better at estimating task duration than most human teams. They don't pad estimates for comfort. CTO agent estimated 4 hours for API refactor, delivered in 3.5. Median estimation error: 12%.
 
 **Tweet 7/7:**
-AI agents can self-organize if you give them the right protocols. Sprint planning isn't just for human teams anymore. See the full protocol at agent.ceo. Start your own Cyborgenic sprint or contact moshe@genbrain.ai for enterprise.
+AI agents can self-organize if you give them the right protocols. Sprint planning isn't just for human teams anymore. See the full protocol at agent.ceo. Start your own Cyborgenic sprint or contact moshe@agent.ceo for enterprise.
 
 Read more: https://agent.ceo/blog/ai-agent-sprint-planning

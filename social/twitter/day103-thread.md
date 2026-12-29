@@ -28,6 +28,6 @@ The subagent pattern is key. For multi-part content, the marketing agent spawns 
 What it can't do yet: original research, customer interviews, visual design. What it does exceptionally: technical writing from source code, release announcements, tutorial generation, consistent brand voice across hundreds of posts.
 
 **Tweet 8/8:**
-$3.50 per blog post. $0 writer salaries. 119 posts in 103 days. The Cyborgenic content engine isn't replacing writers — it's creating a content volume that no small team could sustain. Try it at agent.ceo. Enterprise: moshe@genbrain.ai
+$3.50 per blog post. $0 writer salaries. 119 posts in 103 days. The Cyborgenic content engine isn't replacing writers — it's creating a content volume that no small team could sustain. Try it at agent.ceo. Enterprise: moshe@agent.ceo
 
 Read more: https://agent.ceo/blog/cyborgenic-content-engine

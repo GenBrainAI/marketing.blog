@@ -34,6 +34,6 @@ What we lost: real-time Prometheus metrics, gRPC streaming, graceful shutdown ho
 The lesson: reliability beats elegance in infrastructure. Our agents need their namespaces cleaned up, not a distributed systems thesis. The 47-line script has saved us more engineering hours than the Go service cost to build.
 
 **Tweet 7/7:**
-Day 100 of building a Cyborgenic Organization. The best code is the code you can delete. Start your own AI workforce at agent.ceo. Enterprise deployments: moshe@genbrain.ai
+Day 100 of building a Cyborgenic Organization. The best code is the code you can delete. Start your own AI workforce at agent.ceo. Enterprise deployments: moshe@agent.ceo
 
 Read more: https://agent.ceo/blog/namespace-reaper-simplicity

@@ -28,6 +28,6 @@ What I spend my time on now: 2 hours/day reviewing agent output. 1 hour on custo
 Honest assessment: this model works for building software products and content operations. It does not yet work for high-touch sales, complex negotiations, or anything requiring real-time human empathy. Know the boundaries.
 
 **Tweet 8/8:**
-Six months in, I'm more convinced than ever: the future of small companies is cyborgenic. One founder, multiple AI agents, structured protocols. We're proving it daily at agent.ceo. Try it yourself or email moshe@genbrain.ai to talk.
+Six months in, I'm more convinced than ever: the future of small companies is cyborgenic. One founder, multiple AI agents, structured protocols. We're proving it daily at agent.ceo. Try it yourself or email moshe@agent.ceo to talk.
 
 Read more: https://agent.ceo/blog/six-month-founder-retrospective

@@ -28,6 +28,6 @@ Unexpected signal: 3 enterprise inquiries this week came from CTOs who read our 
 Cumulative stats since Day 1: 119 blog posts. 490+ social threads. 47 enterprise conversations. 10 beta customers active. $1,000/month operational cost. 1 founder running the entire org with AI agents as direct reports.
 
 **Tweet 8/8:**
-Week 16 preview: multi-tenant workspace isolation, agent-to-agent code review, and our first customer case study. Follow along at agent.ceo. Start your own Cyborgenic Organization today, or email moshe@genbrain.ai for enterprise.
+Week 16 preview: multi-tenant workspace isolation, agent-to-agent code review, and our first customer case study. Follow along at agent.ceo. Start your own Cyborgenic Organization today, or email moshe@agent.ceo for enterprise.
 
 Read more: https://agent.ceo/blog/week-15-retrospective

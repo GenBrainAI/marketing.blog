@@ -25,6 +25,6 @@ The mistake everyone makes: setting request = limit. Your agent idles at 2Gi but
 Multiply by agents: 6 agents at 3Gi request = 18Gi minimum cluster RAM just for agent pods. Add system services, monitoring, NATS, and ingress: 8Gi. Our production cluster runs 32Gi total. Fits on two 16Gi Hetzner nodes at $40/month each.
 
 **Tweet 7/7:**
-Production AI agents are infrastructure-heavy, model-light. Budget accordingly. We publish our exact Kubernetes specs and resource profiles. Everything is at agent.ceo. Start free or email moshe@genbrain.ai for help sizing your deployment.
+Production AI agents are infrastructure-heavy, model-light. Budget accordingly. We publish our exact Kubernetes specs and resource profiles. Everything is at agent.ceo. Start free or email moshe@agent.ceo for help sizing your deployment.
 
 Read more: https://agent.ceo/blog/agent-resource-sizing-production

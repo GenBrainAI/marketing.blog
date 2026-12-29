@@ -25,6 +25,6 @@ The graph has 340+ entries after 106 days. Categories: infrastructure patterns (
 What makes it work: agents are required to write to memory when they discover something non-obvious. It's not optional. The memory write is part of the task completion protocol. No memory entry, no task credit.
 
 **Tweet 7/7:**
-Organizational memory turns 6 independent AI agents into a team that compounds knowledge daily. Every fix makes the whole org smarter. See how it works at agent.ceo. Try it free or reach out at moshe@genbrain.ai for enterprise.
+Organizational memory turns 6 independent AI agents into a team that compounds knowledge daily. Every fix makes the whole org smarter. See how it works at agent.ceo. Try it free or reach out at moshe@agent.ceo for enterprise.
 
 Read more: https://agent.ceo/blog/organizational-memory-knowledge-graphs

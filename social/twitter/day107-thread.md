@@ -25,6 +25,6 @@ The outcome: DevOps won on cost and speed. CTO won on security. CEO agent propos
 The key insight: AI agents don't have egos, but they do have context bias. An agent steeped in security docs will overweight security. The meeting protocol forces explicit tradeoff scoring so no single agent's context dominates.
 
 **Tweet 7/7:**
-Structured disagreement between AI agents produces better decisions than any single agent alone. We've open-sourced the meeting protocol spec. See it in action at agent.ceo or contact moshe@genbrain.ai for enterprise.
+Structured disagreement between AI agents produces better decisions than any single agent alone. We've open-sourced the meeting protocol spec. See it in action at agent.ceo or contact moshe@agent.ceo for enterprise.
 
 Read more: https://agent.ceo/blog/agent-meeting-protocol

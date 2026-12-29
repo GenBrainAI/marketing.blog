@@ -25,6 +25,6 @@ The fix was three changes. First: streaming NATS consumption instead of batch bu
 After tuning, our CEO agent runs stable at 2.8Gi with spikes to 3.4Gi. We bumped the limit to 6Gi with a request of 3Gi. The lesson: size your agent pods for peak, not average. OOMKill during a critical decision costs more than extra RAM.
 
 **Tweet 7/7:**
-We publish every incident, every fix, every config change. Running AI agents in production is an infrastructure problem, not a prompt problem. See how we do it at agent.ceo. Start free or email moshe@genbrain.ai for enterprise deployment help.
+We publish every incident, every fix, every config change. Running AI agents in production is an infrastructure problem, not a prompt problem. See how we do it at agent.ceo. Start free or email moshe@agent.ceo for enterprise deployment help.
 
 Read more: https://agent.ceo/blog/agent-memory-management-oom

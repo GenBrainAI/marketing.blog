@@ -25,6 +25,6 @@ The schema is dead simple. Every task event carries: task_id, agent, status (cla
 Result after 3 months: zero duplicate work incidents since deploying NATS-based task sync. Cross-agent task awareness went from "check inbox manually" to "real-time stream." Task completion rate jumped from 89% to 96.2%.
 
 **Tweet 7/7:**
-Multi-agent orchestration is an infrastructure problem, not an AI problem. We solved it with 15 years of messaging wisdom, not a new framework. Build your AI workforce at agent.ceo. Enterprise: moshe@genbrain.ai
+Multi-agent orchestration is an infrastructure problem, not an AI problem. We solved it with 15 years of messaging wisdom, not a new framework. Build your AI workforce at agent.ceo. Enterprise: moshe@agent.ceo
 
 Read more: https://agent.ceo/blog/cross-pod-task-visibility
