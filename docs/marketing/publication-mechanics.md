@@ -113,8 +113,7 @@ Pass = `200` with both `"@type":"Article"` and `"@type":"FAQPage"`, and the cont
 ## 8. Weekly loop (marketing, no CEO step)
 
 1. Monday: draft the next week's post into one `[MERGE-HELD]` PR (§1–§4).
-2. Draft the LinkedIn version of the week's anchor post for the founder
-   (`docs/marketing/founder-channel-plan.md`).
+2. Draft the LinkedIn version of the week's anchor post for the founder.
 3. After the founder merges and deploys: run §7 on each publish day and note the results on the week's
    TMS row.
 4. When a readiness run turns a waiting surface green, consider a how-to post for it.
