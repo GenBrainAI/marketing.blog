@@ -1,6 +1,6 @@
 # Publication mechanics — from draft to a served post, with no CEO step
 
-Written once for `task-8ed603a6`, 2026-09-13. Calendar: [`content-calendar-2026-09-14.md`](content-calendar-2026-09-14.md).
+Written once for `task-8ed603a6`, 2026-09-13.
 
 ## 0. The route, and the decision it needs
 
@@ -42,8 +42,8 @@ Body rules:
 
 ## 2. Check every claim (the gate, before the PR)
 
-Every sentence about agent.ceo must map to a truth code in the calendar (R K A L M G P D I S). Put the
-table in the PR body: `slug | claim | truth code | re-run command`. If a claim has no code, cut it.
+Every sentence about agent.ceo must be true on the live site today, with a command that shows it. Put the
+table in the PR body: `slug | claim | re-run command`. If a claim has no command, cut it.
 
 Re-run commands anyone can execute:
 
@@ -112,11 +112,10 @@ Pass = `200` with both `"@type":"Article"` and `"@type":"FAQPage"`, and the cont
 
 ## 8. Weekly loop (marketing, no CEO step)
 
-1. Monday: draft the next week's calendar rows into one `[MERGE-HELD]` PR (§1–§4).
-2. Draft the LinkedIn version of the week's anchor post for the founder
-   (`docs/marketing/founder-channel-plan.md`).
+1. Monday: draft the next week's post into one `[MERGE-HELD]` PR (§1–§4).
+2. Draft the LinkedIn version of the week's anchor post for the founder.
 3. After the founder merges and deploys: run §7 on each publish day and note the results on the week's
    TMS row.
-4. When a readiness run turns a waiting surface green, add its how-to row to the calendar.
+4. When a readiness run turns a waiting surface green, consider a how-to post for it.
 5. When a pillar page lands, add one line to `public/llms.txt` and `public/llms-full.txt` in the next
    PR.

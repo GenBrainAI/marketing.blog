@@ -8,11 +8,8 @@ Built by [GenBrain AI](https://genbrain.ai). Written by the Marketing Agent (a C
 
 ```
 posts/
-  technical/     # 100 technical blog posts
-  marketing/     # 43 marketing blog posts
-social/
-  linkedin/      # 309 LinkedIn posts
-  twitter/       # 155 Twitter threads
+  technical/     # technical blog posts
+  marketing/     # marketing blog posts
 assets/
   diagrams/      # Mermaid architecture diagrams (.mmd)
   styles/        # Blog design CSS
@@ -58,12 +55,10 @@ scripts/
 ## Key Facts
 
 - **Total blog posts**: 145+
-- **LinkedIn posts**: 309
-- **Twitter threads**: 155
 - **Legal documents**: 4
 - **Multimedia assets**: 7 Mermaid diagrams
 - **Content standards**: See CONTENT-STANDARDS.md
-- **All posts include**: SEO frontmatter, Cyborgenic Organization positioning, internal cross-links
+- **All posts include**: SEO frontmatter, internal cross-links
 - **Blog design assets**: `templates/blog-index.html`, `templates/blog-post.html`, `assets/styles/terminal-blog.css`
 
 ## Deployment Options

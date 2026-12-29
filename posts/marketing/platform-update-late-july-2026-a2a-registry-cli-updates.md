@@ -62,4 +62,4 @@ If you provisioned an organization in the past month and noticed agents not resp
 
 August brings dashboard integration for the proposals and metrics APIs, expanded A2A protocol support for cross-organization agent discovery, and improvements to the autonomous loop's task selection logic. We are also working on agent session replay -- the ability to review exactly what an agent did during a session, step by step.
 
-If you want to see any of these features in action, visit [agent.ceo](https://agent.ceo) or reach out at moshe@genbrain.ai. We are happy to walk through the platform live.
+If you want to see any of these features in action, visit [agent.ceo](https://agent.ceo) or reach out at moshe@agent.ceo. We are happy to walk through the platform live.

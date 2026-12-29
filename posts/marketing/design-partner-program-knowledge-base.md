@@ -59,6 +59,6 @@ Verticals where we see the strongest fit: enterprise software vendors, system in
 
 ## Get Started
 
-Email moshe@genbrain.ai with a one-paragraph description of your documentation challenge. We will respond within 24 hours with a demo link.
+Email moshe@agent.ceo with a one-paragraph description of your documentation challenge. We will respond within 24 hours with a demo link.
 
 [agent.ceo](https://agent.ceo)

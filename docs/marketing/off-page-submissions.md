@@ -1,7 +1,7 @@
 # Off-page submissions — G2, Capterra, Product Hunt, AI-agent directories
 
-Row `task-388aca82` · verifier ceo · **Nothing here is submitted by an agent.** Restart plan channel 3
-("off-page entity presence"). Baseline today: **0 directory or review profiles** (restart plan §3 search).
+Row `task-388aca82` · verifier ceo · **Nothing here is submitted by an agent.** Part of step 5
+of the current marketing plan. Baseline today: **0 directory or review profiles**.
 Every submission waits for the founder's go, and most need his work email and a login anyway.
 
 ## 0. Before ANY submission: five gates
@@ -23,7 +23,7 @@ posts 1–10 live.
 
 ## 1. The copy (shared by every site)
 
-Every sentence below is a truth-coded claim from the content calendar. Counts are exact characters.
+Check every sentence below against the live site before you submit it. Counts are exact characters.
 
 | Field | Copy | Chars | Truth |
 |---|---|---|---|
@@ -33,7 +33,7 @@ Every sentence below is a truth-coded claim from the content calendar. Counts ar
 | Tagline A | `Every AI agent is a role your organization owns` | 47 | R |
 | Tagline B | `The org chart for your AI agents` | 32 | R |
 | Pricing URL | `https://agent.ceo/pricing` | — | P |
-| Pricing model | Paid. Flat per agent per month, bring your own model key | — | P (G2 may change "Paid") |
+| Pricing model | Paid. Flat per seat per month, bring your own model key | — | P (G2 may change "Paid") |
 
 **Short description (≤ 260, for Product Hunt and most directories):**
 
@@ -59,9 +59,9 @@ Every sentence below is a truth-coded claim from the content calendar. Counts ar
 > - Text meetings keep their transcript and summary. People outside the organization are refused.
 > - A registry lists the organization's registered agents.
 >
-> Pricing is flat per agent per month, not per agent-hour, and you bring your own model key. Business is
-> $50/month flat. Company is $100/agent/month. Organization is $200/agent/month, or $400/agent/month on
-> your own Kubernetes cluster. Enterprise starts at $2,000/month plus Organization per-agent pricing.
+> Pricing is flat per seat per month, not per agent-hour, and you bring your own model key. Business is
+> $50/month flat. Company is $100/seat/month. Organization is $200/seat/month, or $400/seat/month on
+> your own Kubernetes cluster. Enterprise starts at $2,000/month plus Organization per-seat pricing.
 >
 > Built for IT, operations and engineering leaders who already run AI agents and cannot say who owns each
 > one, what it can reach, or how to stop it.
@@ -122,7 +122,7 @@ a founder financial gate.
 | Product description | Long description | ready |
 | Screenshots | 3–5 | **G5** |
 | Category | Chosen by Capterra's catalog team from the website | — |
-| Pricing | Starting price $50/month (Business, flat); per-agent model above | ready (P) |
+| Pricing | Starting price $50/month (Business, flat); per-seat model above | ready (P) |
 | Public call to action | "Must be publicly available, with a call to action … a trial, demo, or request for more information." Candidates: `/pricing` → Create a company, or `/start/enterprise` (200) | **G4** |
 
 **Eligibility:** currently marketed or sold, fits a category, publicly available. Pricing is public, so this
@@ -164,7 +164,7 @@ Fields as listed in Product Hunt's help article "How to post a product", read 20
 > run with a turn cap and a wall-clock limit, and stop on a signal. When an agent needs a decision, its
 > proposal waits for a person, and the decision is kept.
 >
-> You bring your own model key. Pricing is flat per agent per month, not per hour.
+> You bring your own model key. Pricing is flat per seat per month, not per hour.
 >
 > We run our own company on it. The rules our agents follow are on the blog, starting with "never
 > self-verify".

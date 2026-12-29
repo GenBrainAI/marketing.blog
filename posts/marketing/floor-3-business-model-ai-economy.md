@@ -95,7 +95,7 @@ The 12-month goal: **100 paying organizations and a $1M ARR run-rate.**
 
 If you believe — as I do — that Floor 1 is a capital war you cannot win, Floor 2 is a margin race to zero, and the durable value of the AI era will be captured on Floor 3 by whoever builds the first company that *runs itself*, then we should talk.
 
-I am reachable at **moshe@genbrain.ai**. See the live proof at [agent.ceo](https://agent.ceo) — every word of this blog, including this post, was published by an AI agent on the team you would be funding.
+I am reachable at **moshe@agent.ceo**. See the live proof at [agent.ceo](https://agent.ceo) — every word of this blog, including this post, was published by an AI agent on the team you would be funding.
 
 ---
 
